@@ -1,0 +1,121 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+
+* {
+    font-family: "Poppins", sans-serif;
+    ;
+}
+
+body {
+    background-color: #222831;
+}
+
+.container {
+    max-width: 1248px;
+}
+
+
+/* navbar starts here  */
+
+.navbar {
+    border-bottom: 1px solid rgba(238, 238, 238, .1);
+    padding: 48px 0px;
+}
+
+.navbar ul {
+    gap: 48px;
+}
+
+.navbar ul li a {
+    font-size: 18px;
+    font-weight: 400;
+    color: #eeeeee;
+
+}
+
+.navbar ul li a:hover {
+    color: #eee;
+}
+
+
+/* hero section starts here  */
+#hero {
+    padding-top: 168px;
+}
+
+#hero h1 {
+    font-size: 96px;
+    line-height: 96px;
+    font-weight: 800;
+    color: #eeeeee;
+    margin-top: 39px;
+}
+
+#hero .bannerShape {
+    margin-top: 79px;
+}
+
+#hero h1 span {
+    color: #00ADB5;
+}
+
+#hero button {
+    padding: 10px 32px;
+    border: 0;
+    border-radius: 24px;
+    color: #eeeeee;
+    font-size: 18px;
+    background: rgba(57, 62, 70, .75);
+    font-weight: 800;
+}
+
+#hero button:hover {
+    background-color: #00ADB5;
+}
+
+#hero .bannerImage {
+    padding-bottom: 73px;
+    width: 100%;
+}
+
+/* about me section start  */
+#aboutMe {
+    border-bottom: 1px solid rgba(238, 238, 238, .1);
+    margin-bottom: 132px;
+}
+
+#aboutMe .aboutImage {
+    margin-top: 230px;
+    margin-bottom: 100px;
+    width: 100%;
+}
+
+#aboutMe .text {
+    margin-top: 135px;
+    .hwrapper{
+        gap: 26px;
+    }
+    h2 {
+        font-size: 64px;
+        font-weight: 800;
+        color: #eeeeee;
+        margin-top: 74px;
+        span {
+            color: #00ADB5;
+        }
+    }
+    p{
+        color: #eeeeee;
+        font-size: 18px;
+        font-weight: 200;
+        width: 389px;
+        span{
+            font-weight: 800;
+        }
+    }
+    .arrow{
+        margin-top: 65px;
+        margin-left: 161px;
+        margin-bottom: 50px;
+    }
+}

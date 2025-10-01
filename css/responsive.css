@@ -1,0 +1,163 @@
+@media (min-width: 320px) and (max-width:576px) {
+    .navbar{
+        padding: 20px;
+        ul{
+            background-color: #00acb59f;
+            padding: 10px;
+            border-bottom-left-radius: 20px;
+            border-top-right-radius: 20px;
+            gap: 0px;
+        }
+    }
+
+    #hero{
+        padding: 5px;
+        h1{
+            font-size: 40px;
+            line-height: 54px;
+        }
+        .bannerShape{
+            display: none;
+        }
+        .btnWrapper{
+            display: flex;
+            gap: 10px;
+            button{
+                font-size: 16px;
+            }
+        }
+        .bannerImage{
+            width: 100%;
+        }
+    }
+
+    #aboutMe{
+        padding:5px;
+        .text{
+            
+            h2{
+                font-size: 45px;
+            }
+            p{
+                width: 100%;
+                font-size: 16px;
+            }
+            .arrow{
+                margin-top: 20px;
+            }
+        }
+        .aboutImage{
+            width: 100%;
+        }
+    }
+}
+
+@media (min-width: 577px) and (max-width:768px) {
+    .navbar{
+        padding: 20px;
+        ul{
+            background-color: #00acb59f;
+            padding: 10px;
+            border-bottom-left-radius: 20px;
+            border-top-right-radius: 20px;
+            gap: 0px;
+        }
+    }
+
+    #hero{
+        padding: 5px;
+        h1{
+            padding-top: 50px;
+            font-size: 50px;
+            line-height: 54px;
+        }
+        .bannerShape{
+            display: none;
+        }
+        .btnWrapper{
+            display: flex;
+            gap: 10px;
+            button{
+                font-size: 16px;
+            }
+        }
+        .bannerImage{
+            width: 100%;
+        }
+    }
+
+    #aboutMe{
+        padding:50px;
+        .text{
+            
+            h2{
+                font-size: 45px;
+            }
+            p{
+                width: 350px;
+                font-size: 16px;
+            }
+            .arrow{
+                margin-top: 20px;
+            }
+        }
+        .aboutImage{
+            width: 100%;
+        }
+    }
+}
+
+@media (min-width: 769px) and (max-width:992px) {
+    .navbar{
+        padding: 20px;
+        ul{
+            background-color: #00acb59f;
+            padding: 10px;
+            border-bottom-left-radius: 20px;
+            border-top-right-radius: 20px;
+            gap: 0px;
+        }
+    }
+
+    #hero{
+        padding-top: 50px;
+        
+        h1{
+            font-size: 40px;
+            line-height: 54px;
+        }
+        .bannerShape{
+            display: none;
+        }
+        .btnWrapper{
+            display: flex;
+            gap: 10px;
+            button{
+                font-size: 16px;
+            }
+        }
+        .bannerImage{
+            width: 100%;
+        }
+    }
+
+    #aboutMe{
+        padding:5px;
+        .text{
+            
+            h2{
+                font-size: 45px;
+            }
+            p{
+                width: 350px;
+                font-size: 16px;
+            }
+            .arrow{
+                margin-top: 20px;
+            }
+        }
+        .aboutImage{
+            width: 100%;
+        }
+    }
+}
